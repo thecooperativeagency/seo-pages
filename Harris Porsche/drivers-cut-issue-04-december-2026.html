@@ -403,7 +403,13 @@
     .sheet .ph{display:flex;align-items:center;justify-content:center;aspect-ratio:4/5;background:#eeeeee;border:2px dashed #C5A028;color:#5c574e;font:12px/1.4 Arial,sans-serif;text-align:center;padding:16px;}
     .sheet .strip .ph{aspect-ratio:1/1;font-size:10px;}
     .sheet .pair .ph{aspect-ratio:16/10;}
-  </style>
+  
+    .story-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; margin: 26px 0 30px; }
+    .story-pair figure { margin: 0; }
+    .story-pair img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+    .story-pair .story-text h3 { margin-top: 0; }
+    @media (max-width: 720px) { .story-pair { grid-template-columns: 1fr; gap: 12px; } }
+</style>
 <meta name="coop-magazine" data-publication="drivers-cut" data-issue="issue-04-dec-2026" data-store="hp" />
 <style>
 .tbd{background:#fff3a3;color:#7a4b00;font-weight:700;padding:1px 6px;border:1px dashed #b88400;font-family:Arial,sans-serif;font-size:.85em}
@@ -487,17 +493,30 @@
 </section>
 
     <section class="sec" id="saturday">
-      <div class="cover-shot">
-        <img src="../assets/drivers-cut-issue-04/hp-saturday-pmac-i04.jpg" alt="Fans and banners inside the Pete Maravich Assembly Center" />
-        <div class="lockup">
-          <p class="kicker">On Saturday</p>
-          <h2>Saturday at the Maravich Center</h2>
-        </div>
-      </div>
-      <p class="cap">LSU and Southern · every game in December</p>
       <p class="kicker">On Saturday</p>
       <h2>Saturday at the Maravich Center</h2>
-      <p>The LSU men host Hofstra at the Maravich Center on Saturday, December 5, at 1:00 p.m. Central on SEC Network+. Southern is on the road the same afternoon: the men at Fresno State at 1:30 p.m. on USA Network, and the women at Colorado State at 2:00 p.m. on YouTube. On Sunday, the LSU women play at Northwestern State in Natchitoches, Louisiana, at 2:00 p.m. on ESPN+.</p>
+      <div class="story-pair">
+        <figure>
+          <img src="../assets/drivers-cut-issue-04/hp-saturday-pmac-i04.jpg" alt="Fans and banners inside the Pete Maravich Assembly Center" />
+          <p class="cap">LSU · Pete Maravich Assembly Center</p>
+        </figure>
+        <div class="story-text">
+          <h3>Two Tiger Teams, Still Unbeaten</h3>
+          <p>The No. 17 LSU men are 9-0. On Tuesday at the Maravich Center, Wake Forest erased a 16-point deficit and took an 80-79 lead with 41 seconds left. Divine Ugochukwu answered with a 3-pointer from the left wing, and LSU won 84-80. Donovan Dent, the nation’s assists leader, scored 17 and passed 2,000 career points. The men host Hofstra on Saturday, December 5, at 1:00 p.m. Central on SEC Network+.</p>
+          <p>The LSU women are 10-0 after an 84-66 win at North Carolina on Wednesday, their 10th straight. Mikaylah Williams had 30 points and 10 rebounds. On Sunday, they play at Northwestern State in Natchitoches, Louisiana, at 2:00 p.m. on ESPN+.</p>
+        </div>
+      </div>
+      <div class="story-pair">
+        <figure>
+          <img src="../assets/drivers-cut-issue-04/hp-saturday-fgclark-i04.jpg" alt="The F.G. Clark Activity Center at Southern University, with the Awakening sculpture" />
+          <p class="cap">Southern · F.G. Clark Activity Center</p>
+        </figure>
+        <div class="story-text">
+          <h3>Southern’s Long Road Home</h3>
+          <p>The Southern men are 2-7, with both wins at home and all seven losses on the road. Sophomore Sean Van Dorn Jr. was named the SWAC Newcomer of the Week after averaging 15.7 points over three games, including 24 points and 10 rebounds off the bench at Nebraska. The Jaguars play at Fresno State on Saturday at 1:30 p.m. on USA Network and are back at the F.G. Clark Activity Center on December 28.</p>
+          <p>The Southern women, the defending SWAC champions and the league’s preseason pick to finish first, are 1-8 after playing eight of their first nine games away from Baton Rouge. They play at Colorado State on Saturday at 2:00 p.m. on YouTube and come home to face Mobile on December 20.</p>
+        </div>
+      </div>
       <p>LSU football finished 7-5 and is bowl-eligible. The opponent, site and kickoff come with the bowl announcements on Sunday, December 6. Southern also finished 7-5, closing with a 31-29 win over Grambling in the Bayou Classic. Every LSU and Southern game in December is below.</p>
       <p class="cap">LSU football</p>
       <ul class="cal">
@@ -561,7 +580,7 @@
         <li><strong>Sun 20</strong> Southern vs. Mobile, F.G. Clark Activity Center, 2:00 p.m. CT. SWAC TV.
           <span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/drivers-cut-issue-04/calendar/su-w-mobile.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Southern+vs+Mobile&amp;dates=20261220T140000%2F20261220T163000&amp;ctz=America%2FChicago&amp;location=F.G.+Clark+Activity+Center%2C+Baton+Rouge">Google Calendar</a></span></li>
       </ul>
-      <p class="credit">Photos: <a href="https://commons.wikimedia.org/wiki/File:LSU_vs_Miss_St_at_PMAC,_interior_and_banners_-_2013%E2%80%9314.jpg">Spatms / Wikimedia Commons</a> (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Pete_Maravich_Assembly_Center_(Baton_Rouge,_LA).jpg">Spatms / Wikimedia Commons</a> (CC BY-SA 3.0). Schedules checked Dec 4, 2026: <a href="https://lsusports.net/sports/mb/schedule/">LSU men’s basketball</a>, <a href="https://lsusports.net/sports/wbball/schedule/">LSU women’s basketball</a>, <a href="https://lsusports.net/sports/fb/schedule/">LSU football</a>, <a href="https://gojagsports.com/sports/mens-basketball/schedule">Southern men’s basketball</a>, <a href="https://gojagsports.com/sports/womens-basketball/schedule">Southern women’s basketball</a>, <a href="https://gojagsports.com/sports/football/schedule">Southern football</a>. Bowl timing: <a href="https://lsutigerswire.usatoday.com/story/sports/college/lsu/football/2026/12/02/lsu-football-bowl-predictions-espn-liberty-bowl/93023071007/">LSU Tigers Wire, 2 Dec 2026</a>.</p>
+      <p class="credit">Photos: <a href="https://commons.wikimedia.org/wiki/File:LSU_vs_Miss_St_at_PMAC,_interior_and_banners_-_2013%E2%80%9314.jpg">Spatms / Wikimedia Commons</a> (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Pete_Maravich_Assembly_Center_(Baton_Rouge,_LA).jpg">Spatms / Wikimedia Commons</a> (CC BY-SA 3.0); <a href="https://commons.wikimedia.org/wiki/File:F._G._Clark_Activity_Center_and_Awakening_Sculpture,_Baton_Rouge,_LA.jpg">Spatms / Wikimedia Commons</a> (CC BY-SA 4.0). Stories: <a href="https://lsusports.net/news/2026/12/01/no-17-basketball-downs-wake-forest-84-80-in-secacc-challenge">LSU men vs. Wake Forest</a>, <a href="https://lsusports.net/news/2026/12/02/womens-basketball-wins-10th-straight-game-downs-north-carolina-in-secacc-challenge">LSU women at North Carolina</a>, <a href="https://gojagsports.com/news/2026/12/2/mens-basketball-sean-van-dorn-jr-earns-swac-newcomer-mens-basketball-weekly-honor.aspx">Southern men, Van Dorn Jr. honor</a>, <a href="https://gojagsports.com/news/2026/10/7/womens-basketball-southern-picked-to-finish-first-in-swac-womens-basketball-race.aspx">Southern women, SWAC preseason poll</a>. Schedules checked Dec 4, 2026: <a href="https://lsusports.net/sports/mb/schedule/">LSU men’s basketball</a>, <a href="https://lsusports.net/sports/wbball/schedule/">LSU women’s basketball</a>, <a href="https://lsusports.net/sports/fb/schedule/">LSU football</a>, <a href="https://gojagsports.com/sports/mens-basketball/schedule">Southern men’s basketball</a>, <a href="https://gojagsports.com/sports/womens-basketball/schedule">Southern women’s basketball</a>, <a href="https://gojagsports.com/sports/football/schedule">Southern football</a>. Bowl timing: <a href="https://lsutigerswire.usatoday.com/story/sports/college/lsu/football/2026/12/02/lsu-football-bowl-predictions-espn-liberty-bowl/93023071007/">LSU Tigers Wire, 2 Dec 2026</a>.</p>
     </section>
 
     <section class="sec" id="road">
