@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Cooperative Agency//bhbmw-news-issue-04//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lsu-w-houston-i04@bhbmw-news-issue-04.coop
+DTSTAMP:20261204T220000Z
+DTSTART;TZID=America/Chicago:20261213T120000
+DTEND;TZID=America/Chicago:20261213T143000
+SUMMARY:LSU women vs Houston
+LOCATION:Toyota Center\, Houston
+DESCRIPTION:LSU women's basketball\, Houston Hoopfest. 12:00 p.m. CT\, ESPN.
+END:VEVENT
+END:VCALENDAR

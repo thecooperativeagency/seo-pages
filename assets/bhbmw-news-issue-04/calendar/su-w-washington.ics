@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Cooperative Agency//bhbmw-news-issue-04//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:su-w-washington-i04@bhbmw-news-issue-04.coop
+DTSTAMP:20261204T220000Z
+DTSTART;TZID=America/Chicago:20261210T210000
+DTEND;TZID=America/Chicago:20261210T233000
+SUMMARY:Southern at Washington
+LOCATION:Alaska Airlines Arena\, Seattle
+DESCRIPTION:Southern women's basketball. 9:00 p.m. CT\, BIG+.
+END:VEVENT
+END:VCALENDAR
