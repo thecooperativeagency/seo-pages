@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Cooperative Agency//drivers-cut-issue-04//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:su-m-suno-i04@drivers-cut-issue-04.coop
+DTSTAMP:20261204T220000Z
+DTSTART;TZID=America/Chicago:20261228T140000
+DTEND;TZID=America/Chicago:20261228T163000
+SUMMARY:Southern vs Southern University at New Orleans
+LOCATION:F.G. Clark Activity Center\, Baton Rouge
+DESCRIPTION:Southern men's basketball. 2:00 p.m. CT\, SWAC TV.
+END:VEVENT
+END:VCALENDAR

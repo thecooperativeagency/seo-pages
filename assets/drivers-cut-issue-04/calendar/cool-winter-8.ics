@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Cooperative Agency//drivers-cut-issue-04//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cool-winter-8-i04@drivers-cut-issue-04.coop
+DTSTAMP:20261204T220000Z
+DTSTART;TZID=America/Chicago:20261208T193000
+DTEND;TZID=America/Chicago:20261208T213000
+SUMMARY:Cool Winter Nights\, Hot Jazz
+LOCATION:Manship Theatre\, 100 Lafayette St.\, Baton Rouge
+DESCRIPTION:Big band\, jazz and holiday classics.
+END:VEVENT
+END:VCALENDAR
