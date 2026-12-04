@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Cooperative Agency//s-line-news-issue-04//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:brso-holidays-i04@s-line-news-issue-04.coop
+DTSTAMP:20261204T190000Z
+DTSTART;TZID=America/Chicago:20261212T140000
+DTEND;TZID=America/Chicago:20261212T160000
+SUMMARY:Home for the Holidays\, Baton Rouge Symphony Orchestra
+LOCATION:River Center Theatre\, 240 St. Louis St.\, Baton Rouge
+DESCRIPTION:BRSO and Baton Rouge Symphony Chorus with the Livingston Parish Children's Choir.
+END:VEVENT
+END:VCALENDAR

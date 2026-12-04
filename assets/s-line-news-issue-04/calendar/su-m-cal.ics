@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Cooperative Agency//s-line-news-issue-04//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:su-m-cal-i04@s-line-news-issue-04.coop
+DTSTAMP:20261204T190000Z
+DTSTART;TZID=America/Chicago:20261220T140000
+DTEND;TZID=America/Chicago:20261220T163000
+SUMMARY:Southern at California
+LOCATION:Haas Pavilion\, Berkeley
+DESCRIPTION:Southern men's basketball. 2:00 p.m. CT\, ACC Network X.
+END:VEVENT
+END:VCALENDAR

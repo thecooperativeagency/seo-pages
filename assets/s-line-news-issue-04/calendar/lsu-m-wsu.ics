@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Cooperative Agency//s-line-news-issue-04//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lsu-m-wsu-i04@s-line-news-issue-04.coop
+DTSTAMP:20261204T190000Z
+DTSTART;TZID=America/Chicago:20261228T190000
+DTEND;TZID=America/Chicago:20261228T213000
+SUMMARY:LSU vs Washington State
+LOCATION:Maravich Center\, Baton Rouge
+DESCRIPTION:LSU men's basketball. 7:00 p.m. CT\, SEC Network+.
+END:VEVENT
+END:VCALENDAR

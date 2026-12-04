@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Cooperative Agency//s-line-news-issue-04//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:su-m-pacific-i04@s-line-news-issue-04.coop
+DTSTAMP:20261204T190000Z
+DTSTART;TZID=America/Chicago:20261218T220000
+DTEND;TZID=America/Chicago:20261219T003000
+SUMMARY:Southern at Pacific
+LOCATION:Alex G. Spanos Center\, Stockton
+DESCRIPTION:Southern men's basketball. 10:00 p.m. CT\, ESPN+.
+END:VEVENT
+END:VCALENDAR
