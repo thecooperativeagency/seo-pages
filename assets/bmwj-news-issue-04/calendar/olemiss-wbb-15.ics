@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Cooperative Agency//ultimate-driver-bmwj-issue-04//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:olemiss-wbb-15-i04@ultimate-driver-bmwj-issue-04.coop
+DTSTAMP:20261204T220000Z
+DTSTART;TZID=America/Chicago:20261215T180000
+DTEND;TZID=America/Chicago:20261215T203000
+SUMMARY:Ole Miss women at Norfolk State
+LOCATION:Echols Hall\, Norfolk
+DESCRIPTION:Ole Miss women's basketball. 6:00 p.m. CT\, MEAC Network.
+END:VEVENT
+END:VCALENDAR

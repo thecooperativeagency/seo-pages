@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Cooperative Agency//ultimate-driver-bmwj-issue-04//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:boosie-i04@ultimate-driver-bmwj-issue-04.coop
+DTSTAMP:20261204T220000Z
+DTSTART;TZID=America/Chicago:20261205T200000
+DTEND;TZID=America/Chicago:20261205T230000
+SUMMARY:Boosie and Friends: I Love Jackson Concert
+LOCATION:Jackson Convention Complex\, Jackson
+DESCRIPTION:8:00 p.m. CT.
+END:VEVENT
+END:VCALENDAR

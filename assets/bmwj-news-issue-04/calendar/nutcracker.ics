@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Cooperative Agency//ultimate-driver-bmwj-issue-04//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nutcracker-i04@ultimate-driver-bmwj-issue-04.coop
+DTSTAMP:20261204T220000Z
+DTSTART;TZID=America/Chicago:20261205T150000
+DTEND;TZID=America/Chicago:20261205T170000
+SUMMARY:Ballet Mississippi: The Nutcracker
+LOCATION:Thalia Mara Hall\, 255 E Pascagoula St\, Jackson
+DESCRIPTION:Saturday 3:00 p.m. CT. Also Sunday\, December 6\, at 3:00 p.m.
+END:VEVENT
+END:VCALENDAR

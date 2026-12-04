@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Cooperative Agency//ultimate-driver-bmwj-issue-04//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sunkicks-i04@ultimate-driver-bmwj-issue-04.coop
+DTSTAMP:20261204T220000Z
+DTSTART;TZID=America/Chicago:20261209T193000
+DTEND;TZID=America/Chicago:20261209T213000
+SUMMARY:The Sunkicks: Home for the Holidays
+LOCATION:Thalia Mara Hall\, Jackson
+DESCRIPTION:Doors 7:00 p.m.\, show 7:30 p.m. CT.
+END:VEVENT
+END:VCALENDAR

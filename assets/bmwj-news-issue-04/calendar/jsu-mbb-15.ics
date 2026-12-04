@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Cooperative Agency//ultimate-driver-bmwj-issue-04//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jsu-mbb-15-i04@ultimate-driver-bmwj-issue-04.coop
+DTSTAMP:20261204T220000Z
+DTSTART;TZID=America/Chicago:20261215T190000
+DTEND;TZID=America/Chicago:20261215T213000
+SUMMARY:Jackson State men at Tulsa
+LOCATION:Reynolds Center\, Tulsa
+DESCRIPTION:Jackson State men's basketball. 7:00 p.m. CT\, ESPN+.
+END:VEVENT
+END:VCALENDAR

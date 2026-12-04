@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Cooperative Agency//ultimate-driver-bmwj-issue-04//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:esperanza-i04@ultimate-driver-bmwj-issue-04.coop
+DTSTAMP:20261204T220000Z
+DTSTART;TZID=America/Chicago:20261220T190000
+DTEND;TZID=America/Chicago:20261220T220000
+SUMMARY:Esperanza Holiday Showcase
+LOCATION:Duling Hall\, 622 Duling Ave\, Jackson
+DESCRIPTION:Doors 6:00 p.m.\, show 7:00 p.m. CT.
+END:VEVENT
+END:VCALENDAR

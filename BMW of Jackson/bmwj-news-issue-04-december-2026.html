@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Ultimate Driver | Issue 04 · December 2026 | BMW of Jackson</title>
+  <link rel="stylesheet" href="https://thecooperativeagency.github.io/fonts/bmw.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <meta name="coop-magazine" data-publication="ultimate-driver" data-issue="issue-04-dec-2026" data-store="bmwj" />
+  <style>
+
+    :root {
+      --paper: #ffffff;
+      --ink: #141414;
+      --muted: #5c574e;
+      --line: rgba(20,20,20,.14);
+      --m-light: #2A64AC;
+      --m-navy: #163B74;
+      --m-red: #D03C2A;
+      --blue: var(--m-navy);
+      --head: BMWTypeNext, Helvetica, Arial, sans-serif;
+    }
+    .sheet, .sheet * { box-sizing: border-box; }
+    .sheet a { color: inherit; }
+    .sheet img { display: block; width: 100%; }
+    .sheet {
+      font-family: Newsreader, Georgia, "Times New Roman", serif;
+      -webkit-font-smoothing: antialiased;
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--paper);
+      color: var(--ink);
+      padding: 32px 32px 72px;
+    }
+    .mast { border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+    .mast h1 {
+      font-family: var(--head);
+      font-weight: 700;
+      color: var(--blue) !important;
+      font-size: clamp(2.6rem, 10vw, 5.2rem);
+      line-height: .86;
+      letter-spacing: -.04em;
+      margin: 0;
+    }
+    .mast .news {
+      font-family: var(--head);
+      font-weight: 700;
+      letter-spacing: .46em;
+      font-size: 14px;
+      text-transform: uppercase;
+      margin: 10px 0 0;
+    }
+    .mast .sub {
+      font-family: var(--head);
+      letter-spacing: .22em;
+      font-size: 11px;
+      text-transform: uppercase;
+      margin: 12px 0 0;
+    }
+    .hero { margin-top: 0; color: #fff; }
+    .plate { background: #fff; padding: 28px 28px 22px; }
+    .plate h1 {
+      font-family: var(--head);
+      font-weight: 700;
+      color: var(--blue) !important;
+      font-size: clamp(2.5rem, 8.5vw, 4.2rem);
+      line-height: .88;
+      letter-spacing: -.045em;
+      margin: 0;
+    }
+    .plate .meta {
+      font-family: var(--head);
+      font-size: 11px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--m-light) !important;
+      margin: 12px 0 0;
+    }
+    .art { position: relative; }
+    .art img { aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 42%; }
+    .art::after {
+      content: "";
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      height: 62%;
+      background: linear-gradient(to top, rgba(0,0,0,.78) 0%, rgba(0,0,0,.45) 48%, transparent 100%);
+      pointer-events: none;
+    }
+    .story {
+      position: absolute;
+      left: 28px;
+      right: 28px;
+      bottom: 28px;
+      z-index: 2;
+    }
+    .story h2 {
+      color: #fff !important;
+      font-size: clamp(1.7rem, 4.6vw, 2.4rem);
+      line-height: 1.06;
+      letter-spacing: -.03em;
+      margin: 0 0 14px;
+      text-shadow: 0 2px 16px rgba(0,0,0,.7), 0 1px 2px rgba(0,0,0,.5);
+    }
+    .story ul { list-style: none; margin: 0; padding: 0; }
+    .story li {
+      font-family: var(--head);
+      font-size: 11px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: #fff !important;
+      padding: 7px 0;
+      border-top: 1px solid rgba(255,255,255,.32);
+      line-height: 1.35;
+    }
+    .strip { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-top: 8px; }
+    .strip img { aspect-ratio: 1; object-fit: cover; }
+    .cover-meta {
+      display: grid;
+      grid-template-columns: .85fr 1.15fr;
+      gap: 28px;
+      margin-top: 18px;
+    }
+    .issue-box {
+      font-family: var(--head);
+      font-size: 11px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+    .inside .label {
+      font-family: var(--head);
+      font-size: 12px;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--m-light);
+      margin: 0 0 8px;
+    }
+    .inside ul { margin: 0; padding: 0; list-style: none; }
+    .inside li {
+      font-size: 15px;
+      line-height: 1.4;
+      padding: 8px 0;
+      border-top: 1px solid var(--line);
+    }
+    .inside li:first-child { border-top: 0; padding-top: 0; }
+    .sheet .inside li, .sheet .open, .sheet h2, .sheet h3, .sheet .cal li, .sheet .cal strong, .sheet p:not(.kicker) { color: #141414 !important; }
+    .sheet .kicker, .sheet .mast .news, .sheet .mast .sub, .sheet .inside .label { color: var(--m-light) !important; }
+    .sheet .cover-shot .lockup .kicker { color: var(--m-light) !important; }
+    .sheet .story h2, .sheet .story li, .sheet .cover-shot .lockup, .sheet .cover-shot .lockup h2 { color: #fff !important; }
+
+    .toc {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin: 28px 0 0;
+      padding: 14px 0 8px;
+      border-top: 1px solid var(--line);
+    }
+    .toc a {
+      font-family: var(--head);
+      font-size: 11px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--muted);
+    }
+    .open {
+      margin: 48px 0 8px;
+      font-size: clamp(1.6rem, 3vw, 2rem);
+      line-height: 1.4;
+      font-weight: 400;
+    }
+    .sec { margin-top: 64px; }
+    .kicker {
+      font-family: var(--head);
+      font-size: 11px;
+      letter-spacing: .24em;
+      text-transform: uppercase;
+      color: var(--m-light);
+      margin: 0 0 10px;
+    }
+    .sheet h2 {
+      font-family: var(--head);
+      font-size: clamp(2rem, 4vw, 2.7rem);
+      line-height: 1.08;
+      letter-spacing: -.02em;
+      font-weight: 700;
+      margin: 0 0 16px;
+    }
+    .sheet h3 {
+      font-family: var(--head);
+      font-size: 1.55rem;
+      line-height: 1.2;
+      font-weight: 700;
+      margin: 8px 0 12px;
+    }
+    .sheet p { margin: 0 0 16px; font-size: 18px; line-height: 1.72; color: #141414 !important; }
+    .sheet p.open { margin: 40px 0 16px; }
+    .shot { margin: 0 0 10px; }
+    .shot img { aspect-ratio: 16 / 10; object-fit: cover; }
+    .cover-shot {
+      position: relative;
+      margin: 0 0 10px;
+      color: #fff;
+    }
+    .cover-shot img {
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: 50% 38%;
+    }
+    .cover-shot::after {
+      content: "";
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      height: 72%;
+      background: linear-gradient(to top, rgba(0,0,0,.82) 0%, rgba(0,0,0,.55) 42%, rgba(0,0,0,.18) 72%, transparent 100%);
+      pointer-events: none;
+    }
+    .cover-shot .lockup {
+      position: absolute;
+      left: 24px;
+      right: 24px;
+      bottom: 18px;
+      z-index: 1;
+    }
+    .cover-shot .lockup .kicker {
+      color: #fff !important;
+      margin: 0 0 8px;
+    }
+    .cover-shot .lockup h2 {
+      font-family: var(--head);
+      font-weight: 700;
+      color: #fff !important;
+      font-size: clamp(2.4rem, 9vw, 4.4rem);
+      line-height: .88;
+      letter-spacing: -.04em;
+      margin: 0;
+      text-shadow: 0 2px 18px rgba(0,0,0,.75), 0 1px 2px rgba(0,0,0,.55);
+    }
+    .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0 0 12px; }
+    .pair img { aspect-ratio: 4 / 3; object-fit: cover; }
+    .cap {
+      font-family: var(--head);
+      font-size: 10px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 8px 0 18px;
+    }
+    .credit { font-size: 13px; color: var(--muted); }
+    .credit a { text-decoration: underline; text-underline-offset: 3px; }
+    .cal { margin: 18px 0 0; padding: 0; list-style: none; }
+    .cal li {
+      padding: 12px 0;
+      border-top: 1px solid var(--line);
+      font-size: 16px;
+      line-height: 1.5;
+    }
+    .cal strong { font-family: var(--head); letter-spacing: .08em; font-size: 13px; text-transform: uppercase; display: block; margin-bottom: 4px; }
+    .cal a { text-decoration: underline; text-underline-offset: 3px; }
+    .cta {
+      display: inline-block;
+      margin-top: 8px;
+      font-family: var(--head);
+      font-size: 12px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--blue);
+      text-decoration: none;
+      border-bottom: 1px solid var(--blue);
+      padding-bottom: 2px;
+    }
+    .lot-car { margin-top: 40px; }
+    .offers {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      margin: 4px 0 18px;
+    }
+    .offer {
+      background: var(--paper);
+      padding: 14px 16px 16px;
+    }
+    .offer .lbl {
+      font-family: var(--head);
+      font-size: 10px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 6px;
+    }
+    .offer .amt {
+      font-family: var(--head);
+      font-weight: 700;
+      font-size: 1.45rem;
+      line-height: 1.1;
+      letter-spacing: -.02em;
+      color: var(--blue);
+      margin: 0;
+    }
+    .offer .note {
+      font-family: var(--head);
+      font-size: 11px;
+      letter-spacing: .04em;
+      color: var(--muted);
+      margin: 6px 0 0;
+      line-height: 1.35;
+    }
+    .end {
+      margin-top: 56px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      font-family: var(--head);
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.7;
+      text-align: center;
+    }
+    .end .issue-line {
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      margin: 0 0 16px;
+      color: var(--ink);
+    }
+    .end .issue-line a {
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .end .social {
+      display: flex;
+      justify-content: center;
+      gap: 22px;
+      margin: 0 0 16px;
+    }
+    .end .social a {
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--ink);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 2px;
+    }
+    .end .store { margin: 0; color: var(--ink); }
+    .end .store a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+    .end .web { margin: 6px 0 0; }
+    .end .web a { color: var(--muted); text-decoration: none; letter-spacing: .08em; }
+    .fine {
+      font-family: var(--head);
+      font-size: 11px;
+      line-height: 1.45;
+      letter-spacing: .02em;
+      color: var(--muted);
+      margin: 0 0 12px;
+    }
+    @media (max-width: 720px) {
+      .sheet { padding: 18px 16px 56px; }
+      .cover-meta, .strip, .pair { grid-template-columns: 1fr; }
+      .plate { padding: 22px 20px 18px; }
+      .art img { aspect-ratio: 3 / 4; }
+      .art img { aspect-ratio: auto; height: 680px; } .art::after { height: 92%; }
+      .story { left: 20px; right: 20px; bottom: 20px; }
+      .strip img, .pair img { aspect-ratio: 16 / 10; }
+      .cover-shot img { aspect-ratio: 3 / 4; }
+      .cover-shot .lockup { left: 16px; right: 16px; bottom: 16px; }
+    }
+  
+
+    .cal-actions { display:inline-flex; flex-wrap:wrap; gap:10px; margin-top:8px; }
+    .cal-btn {
+      font-family: var(--head, "AudiType", Arial, Helvetica, sans-serif);
+      font-size: 10px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: #2A64AC !important;
+      border: 1px solid #2A64AC;
+      padding: 6px 10px;
+      line-height: 1;
+    }
+    .sheet .cal .cal-btn { text-decoration: none; }
+    #cup .kicker, section#cup .kicker { letter-spacing: .18em; }
+
+</style>
+<style>
+.tbd{background:#fff3a3;color:#7a4b00;font-weight:700;padding:1px 6px;border:1px dashed #b88400;font-family:Arial,sans-serif;font-size:.85em}
+.dec-banner{font:700 11px Arial;background:#222;color:#fff;padding:6px 12px;letter-spacing:.08em}
+.apr-term{font-size:13px;color:var(--muted,#5c574e);margin:16px 0 4px}
+.photo-pending{aspect-ratio:16/10;background:#fff8d6;border:1px dashed #b88400;display:flex;align-items:center;justify-content:center;margin:0 0 10px}
+</style></head>
+
+<body>
+  <!-- verify: dec2026-i04-bmwj-draft-v1 -->
+  <!-- DRAFT · local only · not pushed, not baked, not Quill/Typo/Editor-proofed -->
+  <article class="sheet">
+<div class="dec-banner">DRAFT · for Lance's review · not approved to send</div>
+    <div class="hero">
+      <div class="plate">
+        <h1>The Ultimate<br/>Driver</h1>
+        <p class="meta">BMW of Jackson &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; Issue 04</p>
+      </div>
+      <div class="art">
+        <img src="../assets/bmwj-news-issue-04/bmwj-i04-5-series.jpg" alt="A BMW 5 Series at BMW of Jackson" />
+        <div class="story">
+          <h2>A High Street Way to End the Year</h2>
+          <ul>
+          <li>On the Lot: new BMW offers through January 4</li>
+          <li>On the Lot: BMW Certified, into the new year</li>
+          <li>On Heritage: a hundred years of the Ring</li>
+          <li>On the Road: the iX3 goes the distance</li>
+          <li>On Saturday: hoops, a bowl to come, and one game in Jackson</li>
+          <li>On the Table: the soda fountain on Duling Avenue</li>
+          <li>In the Cup: Hoodoo Espresso, ready to pour</li>
+          <li>On the Town: Mannheim Steamroller at Thalia Mara Hall</li>
+          <li>On the Wrist: a watch designed by its own fans</li>
+          <li>On the Workbench: service before the holiday roads</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="strip">
+      <img src="../assets/bmwj-news-issue-04/bmwj-strip-coliseum-i04.jpg" alt="The Mississippi Coliseum in Jackson" />
+      <img src="../assets/bmwj-news-issue-04/bmwj-strip-brents-i04.jpg" alt="Vintage malted milk tins and a cola bottle at Brent's Drugs" />
+      <img src="../assets/bmwj-news-issue-04/bmwj-strip-furlan-i04.jpg" alt="Close-up of the sky-blue dial of the Furlan Marri Community Design Lab watch" />
+    </div>
+    <div class="cover-meta">
+      <div class="issue-box">The Ultimate Driver<br/>Issue 04<br/>December 2026<br/>BMW of Jackson</div>
+      <div class="inside">
+        <p class="label">Inside</p>
+        <ul>
+          <li>On the Lot: new BMW offers through January 4</li>
+          <li>On the Lot: BMW Certified, into the new year</li>
+          <li>On Heritage: a hundred years of the Ring</li>
+          <li>On the Road: the iX3 goes the distance</li>
+          <li>On Saturday: hoops, a bowl to come, and one game in Jackson</li>
+          <li>On the Table: the soda fountain on Duling Avenue</li>
+          <li>In the Cup: Hoodoo Espresso, ready to pour</li>
+          <li>On the Town: Mannheim Steamroller at Thalia Mara Hall</li>
+          <li>On the Wrist: a watch designed by its own fans</li>
+          <li>On the Workbench: service before the holiday roads</li>
+        </ul>
+      </div>
+    </div>
+    <nav class="toc" aria-label="In this issue">
+      <a href="#lot">On the Lot</a>
+      <a href="#certified">BMW Certified</a>
+      <a href="#heritage">On Heritage</a>
+      <a href="#road">On the Road</a>
+      <a href="#saturday">On Saturday</a>
+      <a href="#table">On the Table</a>
+      <a href="#cup">In the Cup</a>
+      <a href="#town">On the Town</a>
+      <a href="#wrist">On the Wrist</a>
+      <a href="#workbench">On the Workbench</a>
+    </nav>
+    <p class="open">December in Jackson stacks up fast. Mannheim Steamroller fills Thalia Mara Hall on the 18th, and the next night Ole Miss meets NC State at the Mississippi Coliseum, no drive to Oxford required.</p>
+    <p class="open" style="margin-top:0">Things built to go the distance: a racetrack turning a hundred, a soda fountain that has outlasted its pharmacy, an electric SUV with a 434-mile number on the sticker, and a watch that 15,000 people voted into existence. Plus the schedule, game by game.</p>
+
+<section class="sec" id="lot">
+<div class="cover-shot" id="offer-x5"><img src="../assets/bmwj-news-issue-04/bmwj-i04-x5-2027.jpg" alt="BMW X5 at BMW of Jackson" /><div class="lockup"><p class="kicker">On the Lot</p><h2>The Road Home Sales Event</h2></div></div>
+<p class="cap">X5 · BMW of Jackson</p>
+<p class="kicker">On the Lot</p>
+<h2>The Road Home Sales Event</h2>
+<p>For drivers in Jackson, Ridgeland, Madison, Brandon and across Central Mississippi, December's BMW offers at BMW of Jackson are part of the BMW Road Home Sales Event. They run through January 4, 2027. Take delivery by then.</p>
+<div class="lot-car">
+<h3>The X5</h3>
+<p>The 2027 X5 40 xDrive. A $1,000 loyalty credit is available for eligible BMW Financial Services customers.</p>
+<div class="offers" style="grid-template-columns:1fr">
+<div class="offer"><p class="lbl">Lease</p>
+<p class="amt">$999/mo</p>
+<p class="note">36 mo · $7,099 due at signing · 30,000 mi</p></div></div>
+<p class="fine">Some exclusions apply. With approved credit, see dealer for details.</p>
+<p><a class="cta" href="https://bmwofjackson.net/cars/bmw-x5?utm_source=ultimate-driver&amp;utm_medium=site&amp;utm_campaign=ultimate-driver-issue-04&amp;utm_content=shop-x5">Shop X5</a>&nbsp;&nbsp;<a class="cta" href="https://bmwofjackson.net/new-bmw-specials?utm_source=ultimate-driver&amp;utm_medium=site&amp;utm_campaign=ultimate-driver-issue-04&amp;utm_content=shop-specials">Shop specials</a></p>
+</div>
+<div class="lot-car"><div class="shot"><img src="../assets/bmwj-news-issue-04/bmwj-i04-x7.jpg" alt="A BMW X7" /></div><p class="cap">X7 · BMW of Jackson</p>
+
+<h3>The X7</h3>
+<p>The 2027 X7 xDrive40i. A $2,000 loyalty credit is available for eligible BMW Financial Services customers.</p>
+<div class="offers">
+<div class="offer"><p class="lbl">Finance</p>
+<p class="amt">0.9% APR</p>
+<p class="note">available</p></div>
+<div class="offer"><p class="lbl">Lease</p>
+<p class="amt">$969/mo</p>
+<p class="note">39 mo · $10,129 due at signing · 32,500 mi</p></div></div>
+<p class="fine">Some exclusions apply. With approved credit, see dealer for details.</p>
+<p><a class="cta" href="https://bmwofjackson.net/cars/new-x7?utm_source=ultimate-driver&amp;utm_medium=site&amp;utm_campaign=ultimate-driver-issue-04&amp;utm_content=shop-x7">Shop X7</a>&nbsp;&nbsp;<a class="cta" href="https://bmwofjackson.net/new-bmw-specials?utm_source=ultimate-driver&amp;utm_medium=site&amp;utm_campaign=ultimate-driver-issue-04&amp;utm_content=shop-specials">Shop specials</a></p>
+</div>
+<div class="lot-car"><div class="shot"><img src="../assets/bmwj-news-issue-04/bmwj-i04-x3.jpg" alt="A BMW X3" /></div><p class="cap">X3 · BMW of Jackson</p>
+
+<h3>The X3</h3>
+<p>The 2026 X3 30 xDrive. A $1,000 loyalty credit is available for eligible BMW Financial Services customers.</p>
+<div class="offers">
+<div class="offer"><p class="lbl">Finance</p>
+<p class="amt">0.9% APR</p>
+<p class="note">available</p></div>
+<div class="offer"><p class="lbl">Lease</p>
+<p class="amt">$549/mo</p>
+<p class="note">39 mo · $5,299 due at signing · 32,500 mi</p></div></div>
+<p class="fine">Some exclusions apply. With approved credit, see dealer for details.</p>
+<p><a class="cta" href="https://bmwofjackson.net/cars/bmw-x3?utm_source=ultimate-driver&amp;utm_medium=site&amp;utm_campaign=ultimate-driver-issue-04&amp;utm_content=shop-x3">Shop X3</a>&nbsp;&nbsp;<a class="cta" href="https://bmwofjackson.net/new-bmw-specials?utm_source=ultimate-driver&amp;utm_medium=site&amp;utm_campaign=ultimate-driver-issue-04&amp;utm_content=shop-specials">Shop specials</a></p>
+</div>
+<div class="lot-car"><div class="shot"><img src="../assets/bmwj-news-issue-04/bmwj-i04-x1.jpg" alt="X1 · BMW of Jackson" /></div><p class="cap">X1 · BMW of Jackson</p>
+
+<h3>The X1</h3>
+<p>The 2027 X1 xDrive28i. A $1,000 loyalty credit is available for eligible BMW Financial Services customers.</p>
+<div class="offers">
+<div class="offer"><p class="lbl">Finance</p>
+<p class="amt">0.9% APR</p>
+<p class="note">available</p></div>
+<div class="offer"><p class="lbl">Lease</p>
+<p class="amt">$479/mo</p>
+<p class="note">39 mo · $4,579 due at signing · 32,500 mi</p></div></div>
+<p class="fine">Some exclusions apply. With approved credit, see dealer for details.</p>
+<p><a class="cta" href="https://bmwofjackson.net/new-bmw-specials?utm_source=ultimate-driver&amp;utm_medium=site&amp;utm_campaign=ultimate-driver-issue-04&amp;utm_content=shop-specials">Shop specials</a></p>
+</div>
+<p>More new BMW offers are on our specials page this month, including the 3 Series and 5 Series. See <a href="https://bmwofjackson.net/new-bmw-specials?utm_source=ultimate-driver&amp;utm_medium=site&amp;utm_campaign=ultimate-driver-issue-04&amp;utm_content=more-offers">all of this month's BMW specials</a>.</p>
+</section>
+<section class="sec" id="certified">
+<p class="kicker">On the Lot</p>
+<h2>BMW Certified, Into the New Year</h2>
+<p>Shopping BMW Certified? Browse the BMW Certified inventory at BMW of Jackson, serving Jackson, Ridgeland, Madison, Brandon and all of Central Mississippi.</p>
+<p><a class="cta" href="https://bmwofjackson.net/inventory?cpo=true&amp;utm_source=ultimate-driver&utm_medium=site&utm_campaign=ultimate-driver-issue-04&utm_content=shop-certified">Shop BMW Certified</a>&nbsp;&nbsp;<a class="cta" href="https://bmwofjackson.net/new-bmw-specials?utm_source=ultimate-driver&amp;utm_medium=site&amp;utm_campaign=ultimate-driver-issue-04&amp;utm_content=shop-specials">Shop specials</a></p>
+<p class="fine">Some exclusions apply. With approved credit, see dealer for details.</p>
+<p class="credit">BMW of Jackson · 1685 High Street, Jackson · (601) 354-2269. <a href="https://bmwofjackson.net/new-bmw-specials?utm_source=ultimate-driver&amp;utm_medium=site&amp;utm_campaign=ultimate-driver-issue-04&amp;utm_content=lot-footer-specials">See all new BMW specials</a> · <a href="https://bmwofjackson.net/inventory?cpo=true&amp;utm_source=ultimate-driver&utm_medium=site&utm_campaign=ultimate-driver-issue-04&utm_content=lot-footer-certified">Shop BMW Certified</a></p>
+</section>
+
+    <section class="sec" id="heritage">
+      <div class="cover-shot">
+        <img src="../assets/bmwj-news-issue-04/bmwj-heritage-ring-i04.jpg" alt="The ROWE Racing BMW M4 GT3 EVO that won the 2025 24 Hours of Nürburgring" style="object-position: 40% 50%;" />
+        <div class="lockup"><p class="kicker">On Heritage</p><h2>A Hundred Years of the Ring</h2></div>
+      </div>
+      <p class="cap">ROWE Racing BMW M4 GT3 EVO · 2025 24 Hours of Nürburgring winner</p>
+      <p class="kicker">On Heritage</p>
+      <h2>A Hundred Years of the Ring</h2>
+      <p>BMW says every one of its M cars gets its final exam in the same place: the Nordschleife, 20.8 kilometers (about 12.9 miles) and 73 corners of the Nürburgring. To mark the track's 100th anniversary, BMW M built an edition around it, the <strong>100 Jahre Nürburgring Edition</strong>.</p>
+      <p>It comes in its own paint, <strong>Nürburgring Green</strong>, developed just for the edition, or in Sapphire Black metallic with green accents. Inside is black leather with green and white stitching and a "100 Years" logo on the center console. BMW M lists the M3 Sedan, M3 Touring, M4 Coupé, M5 Sedan and M5 Touring as open for orders now, though availability varies by country. BMW also lists an M2 version, with specifications it calls preliminary.</p>
+      <p>BMW's history at the Ring goes back to 1927, the year BMW Motorrad scored its first victory there, and a BMW won the first 24-hour race in 1970. BMW's most recent win came in June 2025, when ROWE Racing's M4 GT3 EVO started 17th and finished first, BMW's 21st overall victory in the race.</p>
+      <p>Curious about the edition? Ask us at BMW of Jackson.</p>
+      <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:ROWE,_BMW_M4_GT3_EVO,_24h_N%C3%BCrburgring_2025_winner_(55053315264).jpg">Thomas Vogt / Wikimedia Commons</a> (CC BY 4.0), shown at the Essen Motor Show 2025. Sources: BMW M, "The 100 Jahre Nürburgring Edition" (<a href="https://www.bmw-m.com/en/all-models/overview-m-and-m-performance/edition-100-jahre-nurburgring.html">BMW M</a>) · BMW Group, "24h Nürburgring: ROWE Racing crowned as the winner," June 22, 2025 (<a href="https://newsroom.bmwgroup.com/global/24h-nurburgring-rowe-racing-crowned-as-the-winner-after-a-sensational-comeback-with-the-bmw-m4-gt3-evo/">BMW Group Newsroom</a>)</p>
+      <p><a class="cta" href="https://bmwofjackson.net/?utm_source=ultimate-driver&amp;utm_medium=site&amp;utm_campaign=ultimate-driver-issue-04&amp;utm_content=ring-heritage">Visit BMW of Jackson</a></p>
+    </section>
+
+    <section class="sec" id="road">
+      <div class="cover-shot">
+        <img src="../assets/bmwj-news-issue-04/bmwj-road-ix3-i04.jpg" alt="The 2027 BMW iX3 50 xDrive" style="object-position: 58% 50%;" />
+        <div class="lockup"><p class="kicker">On the Road</p><h2>The iX3 Goes the Distance</h2></div>
+      </div>
+      <p class="cap">2027 BMW iX3 50 xDrive · Neue Klasse</p>
+      <p class="kicker">On the Road</p>
+      <h2>The iX3 Goes the Distance</h2>
+      <p>The iX3 50 xDrive is the first series-production Neue Klasse BMW, and the first look at where BMW's next generation is headed. It launched in the US on September 25.</p>
+      <p>The number everyone quotes is <strong>434 miles</strong>, BMW's EPA-estimated maximum range, on the 20-inch summer tires. On the standard 20-inch all-season tires, it's 383 miles. The charging number is the one that changes the road trip: an 800-volt system that takes up to <strong>400 kW</strong>, good for about 185 miles in 10 minutes, or 10 to 80 percent in 21 minutes at a compatible DC fast charger. The port is NACS.</p>
+      <p>Standard equipment includes BMW Panoramic Vision, a free-cut central display and bi-directional charging. BMW lists the base price at $61,500 plus $1,350 for destination and handling. That is BMW's list price, not a BMW of Jackson offer. Ask us about the iX3.</p>
+      <p class="credit">Photo: BMW Group. Source: BMW Group Newsroom, "BMW Officially Announces Pricing and Range for 2027 BMW iX3 50 xDrive," May 7, 2026 (<a href="https://newsroom.bmwgroup.com/americas/bmw-officially-announces-pricing-and-range-for-2027-bmw-ix3-50-xdrive/">BMW Group Newsroom</a>)</p>
+    </section>
+
+    <section class="sec" id="saturday">
+      <div class="cover-shot">
+        <img src="../assets/bmwj-news-issue-04/bmwj-saturday-coliseum-i04.jpg" alt="The Mississippi Coliseum in Jackson" style="object-position: 50% 50%;" />
+        <div class="lockup"><p class="kicker">On Saturday</p><h2>Hoops, a Bowl to Come, and One in Jackson</h2></div>
+      </div>
+      <p class="cap">December 1–31 · Ole Miss · Mississippi State · Jackson State</p>
+      <p class="kicker">On Saturday</p>
+      <h2>Hoops, a Bowl to Come, and One in Jackson</h2>
+      <p>The football seasons are done and the bowl picture comes next. Ole Miss is 8–4 after beating Mississippi State 41–17 in the Egg Bowl on November 27, and its bowl matchup is announced Sunday, December 6. Mississippi State finished 5–7. Jackson State finished 8–3 and won't play in the SWAC Championship Game. Alabama A&amp;M plays Prairie View A&amp;M for the title on December 5 at 1:00 p.m. CT on ESPN2.</p>
+      <h3>The weekend game</h3>
+      <p>None of our three teams plays on Saturday, December 5. Sunday, December 6, belongs to the women: <strong>Ole Miss hosts ULM at 2:00 p.m. CT</strong> in the Sandy and John Black Pavilion in Oxford, on SEC Network+. Mississippi State follows at home against Sam Houston at 5:00 p.m. CT on the SEC Network.</p>
+      <ul class="cal">
+        <li><strong>Sun 6</strong> Ole Miss women vs ULM, Sandy and John Black Pavilion, Oxford, 2:00 p.m. CT. SECN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/olemiss-wbb-feature-6.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ole+Miss+women+vs+ULM&amp;dates=20261206T140000%2F20261206T163000&amp;ctz=America%2FChicago&amp;location=Sandy+and+John+Black+Pavilion%2C+Oxford">Google Calendar</a></span></li>
+        <li><strong>Sun 6</strong> Mississippi State women vs Sam Houston, Humphrey Coliseum, Starkville, 5:00 p.m. CT. SEC Network.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/msu-wbb-feature-6.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Mississippi+State+women+vs+Sam+Houston&amp;dates=20261206T170000%2F20261206T193000&amp;ctz=America%2FChicago&amp;location=Humphrey+Coliseum%2C+Starkville">Google Calendar</a></span></li>
+      </ul>
+      <h3>One in Jackson</h3>
+      <p>On <strong>Saturday, December 19, at 6:00 p.m. CT</strong>, Ole Miss plays NC State at the Mississippi Coliseum, 1207 Mississippi Street, in the first 76 Southeast Classic. It's on ESPNU. Admission starts at $41.60, fees included. <a href="https://www.visitjackson.com/events/76-southeast-classic-ole-miss-nc-state-basketball/">Visit Jackson</a></p>
+      <h3>Football</h3>
+      <ul class="cal">
+        <li><strong>Ole Miss</strong> Bowl game to be announced. Ole Miss isn't expected to make the playoff field, and its bowl matchup is announced Sunday, December 6.</li>
+        <li><strong>Mississippi State</strong> Season over, 5–7.</li>
+        <li><strong>Jackson State</strong> Season over, 8–3. Alabama A&amp;M and Prairie View A&amp;M play for the SWAC title December 5.</li>
+      </ul>
+      <p>Ole Miss, Mississippi State and Jackson State, every December game on the schedule, in date order. All times are Central. TV is as listed by ESPN and the schools.</p>
+      <h3>Ole Miss men's basketball</h3>
+      <ul class="cal">
+        <li><strong>Tue 1</strong> at Virginia Tech, Cassell Coliseum, Blacksburg. Final: Ole Miss 72, Virginia Tech 66 (W).</li>
+        <li><strong>Mon 7</strong> vs William &amp; Mary, Sandy and John Black Pavilion, Oxford, 7:00 p.m. CT. SECN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/olemiss-mbb-7.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ole+Miss+men+vs+William+%26+Mary&amp;dates=20261207T190000%2F20261207T213000&amp;ctz=America%2FChicago&amp;location=Sandy+and+John+Black+Pavilion%2C+Oxford">Google Calendar</a></span></li>
+        <li><strong>Sat 12</strong> vs ULM, Landers Center, Southaven, 1:00 p.m. CT. SECN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/olemiss-mbb-12.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ole+Miss+men+vs+ULM&amp;dates=20261212T130000%2F20261212T153000&amp;ctz=America%2FChicago&amp;location=Landers+Center%2C+Southaven">Google Calendar</a></span></li>
+        <li><strong>Tue 15</strong> vs Youngstown State, Sandy and John Black Pavilion, Oxford, 6:00 p.m. CT. SECN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/olemiss-mbb-15.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ole+Miss+men+vs+Youngstown+State&amp;dates=20261215T180000%2F20261215T203000&amp;ctz=America%2FChicago&amp;location=Sandy+and+John+Black+Pavilion%2C+Oxford">Google Calendar</a></span></li>
+        <li><strong>Sat 19</strong> vs NC State, 76 Southeast Classic, Mississippi Coliseum, Jackson, 6:00 p.m. CT. ESPNU.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/olemiss-mbb-19.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ole+Miss+men+vs+NC+State&amp;dates=20261219T180000%2F20261219T203000&amp;ctz=America%2FChicago&amp;location=Mississippi+Coliseum%2C+Jackson">Google Calendar</a></span></li>
+        <li><strong>Tue 22</strong> vs Southern Miss, Mississippi Coast Coliseum, Biloxi, 3:00 p.m. CT. SECN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/olemiss-mbb-22.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ole+Miss+men+vs+Southern+Miss&amp;dates=20261222T150000%2F20261222T173000&amp;ctz=America%2FChicago&amp;location=Mississippi+Coast+Coliseum%2C+Biloxi">Google Calendar</a></span></li>
+        <li><strong>Mon 28</strong> vs Jackson State, Sandy and John Black Pavilion, Oxford, 6:00 p.m. CT. SECN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/olemiss-mbb-28.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ole+Miss+men+vs+Jackson+State&amp;dates=20261228T180000%2F20261228T203000&amp;ctz=America%2FChicago&amp;location=Sandy+and+John+Black+Pavilion%2C+Oxford">Google Calendar</a></span></li>
+      </ul>
+      <h3>Ole Miss women's basketball</h3>
+      <ul class="cal">
+        <li><strong>Wed 2</strong> vs NC State, Sandy and John Black Pavilion, Oxford. Final: Ole Miss 83, NC State 76 (W).</li>
+        <li><strong>Sun 6</strong> vs ULM, Sandy and John Black Pavilion, Oxford, 2:00 p.m. CT. SECN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/olemiss-wbb-6.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ole+Miss+women+vs+ULM&amp;dates=20261206T140000%2F20261206T163000&amp;ctz=America%2FChicago&amp;location=Sandy+and+John+Black+Pavilion%2C+Oxford">Google Calendar</a></span></li>
+        <li><strong>Sat 12</strong> vs South Carolina State, Sandy and John Black Pavilion, Oxford, noon CT. SECN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/olemiss-wbb-12.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ole+Miss+women+vs+South+Carolina+State&amp;dates=20261212T120000%2F20261212T143000&amp;ctz=America%2FChicago&amp;location=Sandy+and+John+Black+Pavilion%2C+Oxford">Google Calendar</a></span></li>
+        <li><strong>Tue 15</strong> at Norfolk State, Echols Hall, Norfolk, 6:00 p.m. CT. MEAC Network.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/olemiss-wbb-15.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ole+Miss+women+at+Norfolk+State&amp;dates=20261215T180000%2F20261215T203000&amp;ctz=America%2FChicago&amp;location=Echols+Hall%2C+Norfolk">Google Calendar</a></span></li>
+        <li><strong>Sun 20</strong> vs Temple, West Palm Beach Classic, Rubin Arena, West Palm Beach, 12:15 p.m. CT.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/olemiss-wbb-20.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ole+Miss+women+vs+Temple&amp;dates=20261220T121500%2F20261220T144500&amp;ctz=America%2FChicago&amp;location=Rubin+Arena%2C+West+Palm+Beach">Google Calendar</a></span></li>
+        <li><strong>Mon 21</strong> vs South Dakota State, West Palm Beach Classic, Rubin Arena, West Palm Beach, 12:15 p.m. CT.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/olemiss-wbb-21.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ole+Miss+women+vs+South+Dakota+State&amp;dates=20261221T121500%2F20261221T144500&amp;ctz=America%2FChicago&amp;location=Rubin+Arena%2C+West+Palm+Beach">Google Calendar</a></span></li>
+        <li><strong>Sun 27</strong> vs Mississippi Valley State, Sandy and John Black Pavilion, Oxford, 2:00 p.m. CT. SECN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/olemiss-wbb-27.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ole+Miss+women+vs+Mississippi+Valley+State&amp;dates=20261227T140000%2F20261227T163000&amp;ctz=America%2FChicago&amp;location=Sandy+and+John+Black+Pavilion%2C+Oxford">Google Calendar</a></span></li>
+        <li><strong>Thu 31</strong> vs Oklahoma, Sandy and John Black Pavilion, Oxford, 7:00 p.m. CT. ESPN2.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/olemiss-wbb-31.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ole+Miss+women+vs+Oklahoma&amp;dates=20261231T190000%2F20261231T213000&amp;ctz=America%2FChicago&amp;location=Sandy+and+John+Black+Pavilion%2C+Oxford">Google Calendar</a></span></li>
+      </ul>
+      <h3>Mississippi State men's basketball</h3>
+      <ul class="cal">
+        <li><strong>Wed 2</strong> vs Georgia Tech, Humphrey Coliseum, Starkville. Final: Mississippi State 90, Georgia Tech 80 (W).</li>
+        <li><strong>Mon 7</strong> vs Alabama A&amp;M, Humphrey Coliseum, Starkville, 6:00 p.m. CT. SEC Network.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/msu-mbb-7.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Mississippi+State+men+vs+Alabama+A%26M&amp;dates=20261207T180000%2F20261207T203000&amp;ctz=America%2FChicago&amp;location=Humphrey+Coliseum%2C+Starkville">Google Calendar</a></span></li>
+        <li><strong>Sat 12</strong> at Marquette, Fiserv Forum, Milwaukee, 5:30 p.m. CT. FS1.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/msu-mbb-12.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Mississippi+State+men+at+Marquette&amp;dates=20261212T173000%2F20261212T200000&amp;ctz=America%2FChicago&amp;location=Fiserv+Forum%2C+Milwaukee">Google Calendar</a></span></li>
+        <li><strong>Tue 15</strong> vs Mississippi Valley State, Humphrey Coliseum, Starkville, 6:30 p.m. CT. SECN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/msu-mbb-15.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Mississippi+State+men+vs+Mississippi+Valley+State&amp;dates=20261215T183000%2F20261215T210000&amp;ctz=America%2FChicago&amp;location=Humphrey+Coliseum%2C+Starkville">Google Calendar</a></span></li>
+        <li><strong>Sat 19</strong> vs VCU, Rocket City Classic, Propst Arena, Huntsville, 2:00 p.m. CT. SECN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/msu-mbb-19.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Mississippi+State+men+vs+VCU&amp;dates=20261219T140000%2F20261219T163000&amp;ctz=America%2FChicago&amp;location=Propst+Arena%2C+Huntsville">Google Calendar</a></span></li>
+        <li><strong>Mon 28</strong> vs Campbell, Humphrey Coliseum, Starkville, 6:30 p.m. CT. SECN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/msu-mbb-28.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Mississippi+State+men+vs+Campbell&amp;dates=20261228T183000%2F20261228T210000&amp;ctz=America%2FChicago&amp;location=Humphrey+Coliseum%2C+Starkville">Google Calendar</a></span></li>
+      </ul>
+      <h3>Mississippi State women's basketball</h3>
+      <ul class="cal">
+        <li><strong>Thu 3</strong> vs Virginia, Humphrey Coliseum, Starkville. Final: Mississippi State 81, Virginia 76 (W).</li>
+        <li><strong>Sun 6</strong> vs Sam Houston, Humphrey Coliseum, Starkville, 5:00 p.m. CT. SEC Network.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/msu-wbb-6.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Mississippi+State+women+vs+Sam+Houston&amp;dates=20261206T170000%2F20261206T193000&amp;ctz=America%2FChicago&amp;location=Humphrey+Coliseum%2C+Starkville">Google Calendar</a></span></li>
+        <li><strong>Sun 13</strong> vs Texas Tech, Humphrey Coliseum, Starkville, 2:00 p.m. CT. SECN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/msu-wbb-13.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Mississippi+State+women+vs+Texas+Tech&amp;dates=20261213T140000%2F20261213T163000&amp;ctz=America%2FChicago&amp;location=Humphrey+Coliseum%2C+Starkville">Google Calendar</a></span></li>
+        <li><strong>Wed 16</strong> vs Samford, Humphrey Coliseum, Starkville, 6:30 p.m. CT. SECN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/msu-wbb-16.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Mississippi+State+women+vs+Samford&amp;dates=20261216T183000%2F20261216T210000&amp;ctz=America%2FChicago&amp;location=Humphrey+Coliseum%2C+Starkville">Google Calendar</a></span></li>
+        <li><strong>Sun 20</strong> at Davidson, Belk Arena, Davidson, noon CT. ESPN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/msu-wbb-20.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Mississippi+State+women+at+Davidson&amp;dates=20261220T120000%2F20261220T143000&amp;ctz=America%2FChicago&amp;location=Belk+Arena%2C+Davidson">Google Calendar</a></span></li>
+        <li><strong>Mon 28</strong> vs Jackson State, Humphrey Coliseum, Starkville, 3:00 p.m. CT. SECN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/msu-wbb-28.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Mississippi+State+women+vs+Jackson+State&amp;dates=20261228T150000%2F20261228T173000&amp;ctz=America%2FChicago&amp;location=Humphrey+Coliseum%2C+Starkville">Google Calendar</a></span></li>
+        <li><strong>Thu 31</strong> at Missouri, Mizzou Arena, Columbia, 3:00 p.m. CT. SECN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/msu-wbb-31.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Mississippi+State+women+at+Missouri&amp;dates=20261231T150000%2F20261231T173000&amp;ctz=America%2FChicago&amp;location=Mizzou+Arena%2C+Columbia">Google Calendar</a></span></li>
+      </ul>
+      <h3>Jackson State men's basketball</h3>
+      <ul class="cal">
+        <li><strong>Wed 2</strong> at Memphis, FedExForum, Memphis. Final: Jackson State 57, Memphis 83 (L).</li>
+        <li><strong>Tue 8</strong> at Texas, Moody Center, Austin, 7:00 p.m. CT. SECN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/jsu-mbb-8.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Jackson+State+men+at+Texas&amp;dates=20261208T190000%2F20261208T213000&amp;ctz=America%2FChicago&amp;location=Moody+Center%2C+Austin">Google Calendar</a></span></li>
+        <li><strong>Tue 15</strong> at Tulsa, Reynolds Center, Tulsa, 7:00 p.m. CT. ESPN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/jsu-mbb-15.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Jackson+State+men+at+Tulsa&amp;dates=20261215T190000%2F20261215T213000&amp;ctz=America%2FChicago&amp;location=Reynolds+Center%2C+Tulsa">Google Calendar</a></span></li>
+        <li><strong>Thu 17</strong> at Oklahoma, Lloyd Noble Center, Norman, 8:00 p.m. CT. SEC Network.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/jsu-mbb-17.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Jackson+State+men+at+Oklahoma&amp;dates=20261217T200000%2F20261217T223000&amp;ctz=America%2FChicago&amp;location=Lloyd+Noble+Center%2C+Norman">Google Calendar</a></span></li>
+        <li><strong>Sun 20</strong> at Saint Louis, Chaifetz Arena, St. Louis, 2:00 p.m. CT. ESPN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/jsu-mbb-20.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Jackson+State+men+at+Saint+Louis&amp;dates=20261220T140000%2F20261220T163000&amp;ctz=America%2FChicago&amp;location=Chaifetz+Arena%2C+St.+Louis">Google Calendar</a></span></li>
+        <li><strong>Tue 22</strong> at Louisiana Tech, Thomas Assembly Center, Ruston, 2:00 p.m. CT. ESPN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/jsu-mbb-22.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Jackson+State+men+at+Louisiana+Tech&amp;dates=20261222T140000%2F20261222T163000&amp;ctz=America%2FChicago&amp;location=Thomas+Assembly+Center%2C+Ruston">Google Calendar</a></span></li>
+        <li><strong>Mon 28</strong> at Ole Miss, Sandy and John Black Pavilion, Oxford, 6:00 p.m. CT. SECN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/jsu-mbb-28.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Jackson+State+men+at+Ole+Miss&amp;dates=20261228T180000%2F20261228T203000&amp;ctz=America%2FChicago&amp;location=Sandy+and+John+Black+Pavilion%2C+Oxford">Google Calendar</a></span></li>
+      </ul>
+      <h3>Jackson State women's basketball</h3>
+      <ul class="cal">
+        <li><strong>Fri 11</strong> at Northwestern State, Prather Coliseum, Natchitoches, noon CT. ESPN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/jsu-wbb-11.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Jackson+State+women+at+Northwestern+State&amp;dates=20261211T120000%2F20261211T143000&amp;ctz=America%2FChicago&amp;location=Prather+Coliseum%2C+Natchitoches">Google Calendar</a></span></li>
+        <li><strong>Thu 17</strong> at Auburn, Neville Arena, Auburn, 4:00 p.m. CT. SECN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/jsu-wbb-17.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Jackson+State+women+at+Auburn&amp;dates=20261217T160000%2F20261217T183000&amp;ctz=America%2FChicago&amp;location=Neville+Arena%2C+Auburn">Google Calendar</a></span></li>
+        <li><strong>Sat 19</strong> at UAB, Bartow Arena, Birmingham, 2:00 p.m. CT. ESPN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/jsu-wbb-19.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Jackson+State+women+at+UAB&amp;dates=20261219T140000%2F20261219T163000&amp;ctz=America%2FChicago&amp;location=Bartow+Arena%2C+Birmingham">Google Calendar</a></span></li>
+        <li><strong>Mon 28</strong> at Mississippi State, Humphrey Coliseum, Starkville, 3:00 p.m. CT. SECN+.<br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/jsu-wbb-28.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Jackson+State+women+at+Mississippi+State&amp;dates=20261228T150000%2F20261228T173000&amp;ctz=America%2FChicago&amp;location=Humphrey+Coliseum%2C+Starkville">Google Calendar</a></span></li>
+      </ul>
+      <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Mississippi_State_Fairgrounds_December_2018_1_(Mississippi_Coliseum).jpg">Michael Barera / Wikimedia Commons</a> (CC BY-SA 4.0). Schedules: <a href="https://olemisssports.com/sports/mbball/schedule/2026-27">Ole Miss men</a>, <a href="https://olemisssports.com/sports/wbball/schedule/2026-27">Ole Miss women</a>, <a href="https://hailstate.com/sports/mens-basketball/schedule/2026-27">Mississippi State men</a>, <a href="https://hailstate.com/sports/womens-basketball/schedule/2026-27">Mississippi State women</a>, <a href="https://gojsutigers.com/sports/mens-basketball/schedule/2026-27">Jackson State men</a>, <a href="https://gojsutigers.com/sports/womens-basketball/schedule/2026-27">Jackson State women</a> · Football: <a href="https://olemisssports.com/sports/football/schedule/2026">Ole Miss</a>, <a href="https://swac.org/news/2026/12/3/pepsi-swac-football-championship-presented-by-general-motors-know-before-you-go.aspx">SWAC</a></p>
+    </section>
+
+    <section class="sec" id="table">
+      <div class="cover-shot">
+        <img src="../assets/bmwj-news-issue-04/bmwj-table-brents-i04.jpg" alt="A burger and onion rings at Brent's Drugs" style="object-position: 50% 40%;" />
+        <div class="lockup"><p class="kicker">On the Table</p><h2>The Soda Fountain on Duling Avenue</h2></div>
+      </div>
+      <p class="cap">Brent's Drugs · 655 Duling Avenue · Fondren</p>
+      <p class="kicker">On the Table</p>
+      <h2>The Soda Fountain on Duling Avenue</h2>
+      <p>Brent's Drugs opened in October 1946, when pharmacist Alvin Brent left downtown to open a pharmacy and soda fountain in Fondren. The pharmacy is long gone. The soda fountain is not: the counter and the classic bar stools are still in the original 1946 spot.</p>
+      <p>Start with the <strong>Brent's Burger and onion rings</strong>. The menu runs to shakes, floats and sundaes. On Saturday, December 5, from 9 to 11 a.m., Santa stops by with free hot cocoa and marshmallows, and Brent's <strong>Peppermint Mini Shake</strong> is on hand.</p>
+      <p>Brent's is closed on Christmas Day and New Year's Day. The rest of its hours are on its website.</p>
+      <p class="credit">Photos: <a href="https://www.brentsdrugs.com">Brent's Drugs</a>. <a href="https://www.brentsdrugs.com">Website</a> · <a href="https://www.brentsdrugs.com/our-story">Our story</a> · <a href="https://www.visitjackson.com/events/santa-claus-at-brents/">Santa at Brent's, Visit Jackson</a> · (601) 366-3427</p>
+      <p><a class="cta" href="https://www.brentsdrugs.com">Brent's Drugs</a></p>
+    </section>
+
+    <section class="sec" id="cup">
+      <div class="cover-shot">
+        <img src="../assets/bmwj-news-issue-04/bmwj-cup-cathead-i04.jpg" alt="A bottle of Cathead Hoodoo Espresso" style="object-position: 50% 30%;" />
+        <div class="lockup"><p class="kicker">In the Cup</p><h2>Hoodoo Espresso, Ready to Pour</h2></div>
+      </div>
+      <p class="cap">Cathead Distillery · 422 S. Farish Street</p>
+      <p class="kicker">In the Cup</p>
+      <h2>Hoodoo Espresso, Ready to Pour</h2>
+      <p>Cathead Distillery on Farish Street sells a bottled espresso martini called <strong>Hoodoo Espresso</strong>. It has three ingredients: Cathead Vodka, single-estate coffee from North Shore Specialty Coffee and Demerara sugar.</p>
+      <p>It's pre-batched, so all that's left is a shake over ice. One 750-milliliter bottle makes eight martinis, and the label puts it at 30 percent alcohol by volume. It is $34.95 at the Gift &amp; Bottle Shop, open Monday through Friday, 10 a.m. to 5 p.m. Must be 21 or older.</p>
+      <p class="credit">Photo: <a href="https://catheaddistillery.com/shop-spirits/hoodoo-espresso/">Cathead Distillery</a>. <a href="https://catheaddistillery.com/shop-spirits/hoodoo-espresso/">Hoodoo Espresso</a> · (601) 667-3038</p>
+      <p><a class="cta" href="https://catheaddistillery.com/shop-spirits/hoodoo-espresso/">Cathead Distillery</a></p>
+    </section>
+
+    <section class="sec" id="town">
+      <div class="cover-shot">
+        <img src="../assets/bmwj-news-issue-04/bmwj-town-thalia-i04.jpg" alt="Thalia Mara Hall in Jackson" style="object-position: 50% 50%;" />
+        <div class="lockup"><p class="kicker">On the Town</p><h2>Mannheim Steamroller at Thalia Mara Hall</h2></div>
+      </div>
+      <p class="cap">Friday, December 18 · Thalia Mara Hall</p>
+      <p class="kicker">On the Town</p>
+      <h2>Mannheim Steamroller at Thalia Mara Hall</h2>
+      <p>Mannheim Steamroller Christmas plays Thalia Mara Hall, 255 E. Pascagoula Street, on Friday, December 18, at 7:30 p.m. It's Chip Davis's holiday show: 15 musicians on more than 20 instruments, with multimedia effects behind them.</p>
+      <p>Street and offsite parking are free, and the garage across from the hall charges at the gate. Buy tickets through Thalia Mara Hall.</p>
+      <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Jackson_December_2018_46_(Thalia_Mara_Hall).jpg">Michael Barera / Wikimedia Commons</a> (CC BY-SA 4.0). Event: <a href="https://thaliamara.live/event/mannheim-steamroller-christmas-2/">Thalia Mara Hall</a></p>
+      <p><strong>Also on the calendar:</strong></p>
+      <ul class="cal">
+        <li><strong>Sat 5</strong> Ballet Mississippi's The Nutcracker, Thalia Mara Hall, 3:00 p.m. CT, also Sunday at 3:00 p.m. <a href="https://thaliamara.live/event/ballet-mississippi-presents-the-nutcracker/">Thalia Mara Hall</a><br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/nutcracker.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ballet+Mississippi%3A+The+Nutcracker&amp;dates=20261205T150000%2F20261205T170000&amp;ctz=America%2FChicago&amp;location=Thalia+Mara+Hall%2C+255+E+Pascagoula+St%2C+Jackson">Google Calendar</a></span></li>
+        <li><strong>Sat 5</strong> Central Mississippi Record Convention, Duling Hall, 9:00 a.m. to 4:00 p.m. CT. All ages. <a href="https://www.ardenland.net/">Ardenland</a><br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/record-convention.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Central+Mississippi+Record+Convention&amp;dates=20261205T090000%2F20261205T160000&amp;ctz=America%2FChicago&amp;location=Duling+Hall%2C+622+Duling+Ave%2C+Jackson">Google Calendar</a></span></li>
+        <li><strong>Sat 5</strong> Boosie and Friends: I Love Jackson Concert, Jackson Convention Complex, 8:00 p.m. CT. <a href="https://www.ardenland.net/">Ardenland</a><br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/boosie.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Boosie+and+Friends%3A+I+Love+Jackson+Concert&amp;dates=20261205T200000%2F20261205T230000&amp;ctz=America%2FChicago&amp;location=Jackson+Convention+Complex%2C+Jackson">Google Calendar</a></span></li>
+        <li><strong>Wed 9</strong> The Sunkicks: Home for the Holidays, Thalia Mara Hall, 7:30 p.m. CT, doors 7:00. All ages. <a href="https://thaliamara.live/events/">Thalia Mara Hall</a><br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/sunkicks.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=The+Sunkicks%3A+Home+for+the+Holidays&amp;dates=20261209T193000%2F20261209T213000&amp;ctz=America%2FChicago&amp;location=Thalia+Mara+Hall%2C+Jackson">Google Calendar</a></span></li>
+        <li><strong>Sat 12</strong> Yazoo The Band, Duling Hall, 8:00 p.m. CT, doors 7:00. All ages. <a href="https://www.ardenland.net/">Ardenland</a><br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/yazoo.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Yazoo+The+Band+at+Duling+Hall&amp;dates=20261212T200000%2F20261212T220000&amp;ctz=America%2FChicago&amp;location=Duling+Hall%2C+622+Duling+Ave%2C+Jackson">Google Calendar</a></span></li>
+        <li><strong>Thu 17</strong> Ardenland Christmas Party, Duling Hall, 6:00 p.m. CT. All ages. <a href="https://www.ardenland.net/">Ardenland</a><br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/ardenland-party.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ardenland+Christmas+Party&amp;dates=20261217T180000%2F20261217T220000&amp;ctz=America%2FChicago&amp;location=Duling+Hall%2C+622+Duling+Ave%2C+Jackson">Google Calendar</a></span></li>
+        <li><strong>Fri 18</strong> Mannheim Steamroller Christmas, Thalia Mara Hall, 7:30 p.m. CT. <a href="https://thaliamara.live/event/mannheim-steamroller-christmas-2/">Thalia Mara Hall</a><br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/mannheim-steamroller.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Mannheim+Steamroller+Christmas&amp;dates=20261218T193000%2F20261218T220000&amp;ctz=America%2FChicago&amp;location=Thalia+Mara+Hall%2C+255+E+Pascagoula+St%2C+Jackson">Google Calendar</a></span></li>
+        <li><strong>Fri 18</strong> Mustache The Band, Duling Hall, 8:00 p.m. CT, doors 7:00. All ages. <a href="https://www.ardenland.net/">Ardenland</a><br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/mustache.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Mustache+The+Band+at+Duling+Hall&amp;dates=20261218T200000%2F20261218T220000&amp;ctz=America%2FChicago&amp;location=Duling+Hall%2C+622+Duling+Ave%2C+Jackson">Google Calendar</a></span></li>
+        <li><strong>Sat 19</strong> The Vamps with The Metrocenter, Duling Hall, 8:00 p.m. CT, doors 7:00. All ages. <a href="https://www.ardenland.net/">Ardenland</a><br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/vamps.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=The+Vamps+with+The+Metrocenter&amp;dates=20261219T200000%2F20261219T220000&amp;ctz=America%2FChicago&amp;location=Duling+Hall%2C+622+Duling+Ave%2C+Jackson">Google Calendar</a></span></li>
+        <li><strong>Sun 20</strong> Esperanza Holiday Showcase, Duling Hall, 7:00 p.m. CT, doors 6:00. All ages. <a href="https://www.ardenland.net/">Ardenland</a><br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/esperanza.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Esperanza+Holiday+Showcase&amp;dates=20261220T190000%2F20261220T220000&amp;ctz=America%2FChicago&amp;location=Duling+Hall%2C+622+Duling+Ave%2C+Jackson">Google Calendar</a></span></li>
+        <li><strong>Sat 26</strong> Pothole Paradise with The Fogies, Duling Hall, 8:00 p.m. CT, doors 7:00. All ages. <a href="https://www.ardenland.net/">Ardenland</a><br/><span class="cal-actions"><a class="cal-btn" href="https://thecooperativeagency.github.io/seo-pages/assets/bmwj-news-issue-04/calendar/pothole.ics">Add to iCal</a><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Pothole+Paradise+with+The+Fogies&amp;dates=20261226T200000%2F20261226T213000&amp;ctz=America%2FChicago&amp;location=Duling+Hall%2C+622+Duling+Ave%2C+Jackson">Google Calendar</a></span></li>
+      </ul>
+    </section>
+
+    <section class="sec" id="wrist">
+      <div class="cover-shot">
+        <img src="../assets/bmwj-news-issue-04/bmwj-wrist-furlan-i04.jpg" alt="The Furlan Marri Community Design Lab watch on a sky-blue strap" style="object-position: 50% 50%;" />
+        <div class="lockup"><p class="kicker">On the Wrist</p><h2>A Watch Designed by Its Own Fans</h2></div>
+      </div>
+      <p class="cap">Furlan Marri Community Design Lab · 38 mm steel</p>
+      <p class="kicker">On the Wrist</p>
+      <h2>A Watch Designed by Its Own Fans</h2>
+      <p>Most watches start in a design studio. This one started with a poll. Swiss brand Furlan Marri let more than 15,000 registered fans choose its size, shape, movement, strap and dial over three rounds of voting. They landed on a 38 mm steel dress-sport watch with a sky-blue dial.</p>
+      <p>The dial is shot-blasted sky blue with a navy hour ring. It runs on a Swiss La Joux-Perret G101 automatic, good for 68 hours, in a case built from seven separate parts. It ships with navy and sky-blue leather straps, and it's <strong>$1,701 before taxes</strong>. Preorders close December 11 at 3 p.m. Central European Time, which is 8 a.m. in Jackson.</p>
+      <p class="credit">Photos: <a href="https://furlanmarri.com/products/community-design-lab">Furlan Marri</a>. Sources: <a href="https://furlanmarri.com/products/community-design-lab">Furlan Marri</a> · Hodinkee, "The Results Are In: This Is the Furlan Marri Community Design Lab Watch," December 1, 2026 (<a href="https://www.hodinkee.com/articles/the-results-are-in-this-is-the-furlan-marri-community-design-lab-watch">Hodinkee</a>)</p>
+      <p><a class="cta" href="https://furlanmarri.com/products/community-design-lab">Furlan Marri</a></p>
+    </section>
+
+    <section class="sec" id="workbench">
+      <p class="kicker">On the Workbench</p>
+      <h2>Book Service Before the Holiday Roads</h2>
+      <p>Cold mornings, the drive to see family, one more stop on the way home. All of it goes better in a car that's been checked first. Book service with BMW of Jackson before you load up.</p>
+      <p><span class="tbd">[PENDING: BMW of Jackson service and sales holiday hours (Christmas Eve, Christmas Day, New Year's Eve and New Year's Day), from the store]</span></p>
+      <p>BMW of Jackson · 1685 High Street, Jackson · (601) 354-2269.</p>
+      <p><a class="cta" href="https://bmwofjackson.net/service-offers?utm_source=ultimate-driver&amp;utm_medium=site&amp;utm_campaign=ultimate-driver-issue-04&amp;utm_content=service-offers">Service offers</a>&nbsp;&nbsp;<a class="cta" href="https://bmwofjackson.net/service?utm_source=ultimate-driver&amp;utm_medium=site&amp;utm_campaign=ultimate-driver-issue-04&amp;utm_content=book-service">Book service</a></p>
+    </section>
+
+    <footer class="end">
+      <p class="issue-line"><a href="https://bmwofjackson.net/ultimate-driver-cover-page?utm_source=ultimate-driver&amp;utm_medium=site&amp;utm_campaign=ultimate-driver-issue-04&amp;utm_content=ultimate-driver-cover-page">The Ultimate Driver</a> · Issue 04 · December 2026</p>
+      <p class="store">BMW of Jackson · 1685 High Street · Jackson, MS 39202 · (601) 354-2269 · <a href="https://bmwofjackson.net/?utm_source=ultimate-driver&amp;utm_medium=site&amp;utm_campaign=ultimate-driver-issue-04&amp;utm_content=home">BMW of Jackson</a></p>
+    </footer>
+  </article>
+<!-- Coop magazine tracking: uses Motive/site gtag if present; does not load GA -->
+<script>
+(function () {
+  var meta = document.querySelector('meta[name="coop-magazine"]');
+  if (!meta) return;
+  var pub = meta.getAttribute('data-publication') || 'magazine';
+  var issue = meta.getAttribute('data-issue') || '';
+  var store = meta.getAttribute('data-store') || '';
+  var pageType = meta.getAttribute('data-page-type') || 'issue';
+  var inbound = {};
+  try {
+    var sp = new URLSearchParams(location.search || '');
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(function (k) {
+      var v = sp.get(k);
+      if (v) inbound[k] = v;
+    });
+  } catch (e) {}
+  function fire(name, params) {
+    params = params || {};
+    params.publication = pub;
+    params.issue = issue;
+    params.store = store;
+    params.page_type = pageType;
+    params.page_path = location.pathname;
+    try {
+      if (document.referrer) params.referrer_host = new URL(document.referrer).hostname;
+    } catch (e) {}
+    Object.keys(inbound).forEach(function (k) { params[k] = inbound[k]; });
+    try {
+      if (typeof gtag === 'function') {
+        gtag('event', name, params);
+        return;
+      }
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push(Object.assign({ event: name }, params));
+    } catch (e) {}
+  }
+  function bind() {
+    fire(pageType === 'cover' ? 'magazine_cover_view' : 'magazine_issue_view', { engagement_type: 'view' });
+    if ('IntersectionObserver' in window) {
+      var seen = {};
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          var id = entry.target.id || entry.target.getAttribute('data-section') || '';
+          if (!id || seen[id]) return;
+          seen[id] = 1;
+          fire('magazine_section_view', { section_id: id });
+        });
+      }, { threshold: 0.35 });
+      document.querySelectorAll('section[id], article[id], [data-section]').forEach(function (el) {
+        io.observe(el);
+      });
+    }
+    document.addEventListener('click', function (ev) {
+      var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+      if (!a) return;
+      var href = a.getAttribute('href') || '';
+      if (!/^https?:/i.test(href)) return;
+      fire('magazine_cta_click', {
+        link_url: href.split('#')[0],
+        link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 80)
+      });
+    }, true);
+  }
+  if (typeof gtag === 'function') {
+    bind();
+    return;
+  }
+  var n = 0;
+  var t = setInterval(function () {
+    n += 1;
+    if (typeof gtag === 'function' || n >= 16) {
+      clearInterval(t);
+      bind();
+    }
+  }, 500);
+})();
+</script>
+<img data-coop="open-pixel" src="https://coop-email-open.thecoopbrla.workers.dev/o.gif?c=ultimate-driver-issue-04&s=bmwj&pub=ultimate-driver&i=issue-04-dec-2026&k=mag" width="1" height="1" alt="" style="display:block;width:1px;height:1px;border:0;" />
+</body>
+</html>

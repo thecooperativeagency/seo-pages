@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Cooperative Agency//ultimate-driver-bmwj-issue-04//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jsu-wbb-11-i04@ultimate-driver-bmwj-issue-04.coop
+DTSTAMP:20261204T220000Z
+DTSTART;TZID=America/Chicago:20261211T120000
+DTEND;TZID=America/Chicago:20261211T143000
+SUMMARY:Jackson State women at Northwestern State
+LOCATION:Prather Coliseum\, Natchitoches
+DESCRIPTION:Jackson State women's basketball. noon CT\, ESPN+.
+END:VEVENT
+END:VCALENDAR
