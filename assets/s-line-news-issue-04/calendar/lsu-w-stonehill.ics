@@ -10,6 +10,6 @@ DTSTART;TZID=America/Chicago:20261215T110000
 DTEND;TZID=America/Chicago:20261215T133000
 SUMMARY:LSU vs Stonehill
 LOCATION:Maravich Center\, Baton Rouge
-DESCRIPTION:LSU women's basketball. 11:00 a.m. CT.
+DESCRIPTION:LSU women's basketball. 11:00 a.m. CT\, SEC Network+.
 END:VEVENT
 END:VCALENDAR
