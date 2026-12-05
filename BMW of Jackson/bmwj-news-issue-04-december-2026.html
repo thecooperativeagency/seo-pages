@@ -387,6 +387,11 @@
     #cup .kicker, section#cup .kicker { letter-spacing: .18em; }
 
     #offer-x5 .lockup .kicker, .sheet #offer-x5 .lockup .kicker, #saturday .cover-shot .lockup .kicker, .sheet #saturday .cover-shot .lockup .kicker { color: #fff !important; }
+    .cpo-rates { grid-template-columns: repeat(3, 1fr); margin-top: 18px; }
+    .cpo-chips { list-style: none; padding: 0; margin: 0 0 6px; display: flex; flex-wrap: wrap; gap: 6px; }
+    .cpo-chips li { font-family: var(--head); font-size: 11px; letter-spacing: .04em; border: 1px solid var(--line); padding: 5px 9px; color: var(--ink, #111); }
+    .cpo-thru { font-family: var(--head); font-size: 12px; color: var(--muted); margin: 6px 0 14px; }
+    @media (max-width: 720px) { .cpo-rates { grid-template-columns: 1fr; } }
     .strip-item { display: block; color: inherit; text-decoration: none; }
     .strip-item img { display: block; width: 100%; }
     .strip-kicker { display: block; font-family: var(--head); font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: var(--m-light); margin: 8px 0 4px; }
@@ -417,11 +422,11 @@
           <ul>
           <li>On the Lot: new BMW offers through January 4</li>
           <li>On the Lot: BMW Certified. Drive the Smart Choice.</li>
-          <li>On the Workbench: tires, service and holiday hours</li>
+          <li>On the Workbench: book service before the holiday roads</li>
           <li>On Heritage: a hundred years of the Ring</li>
           <li>On the Road: the iX3 goes the distance</li>
           <li>On Saturday: hoops, a bowl to come, and one game in Jackson</li>
-          <li>On the Table: the soda fountain on Duling Avenue</li>
+          <li>On the Table: the soda fountain at Brent's Drugs</li>
           <li>In the Cup: Hoodoo Espresso, ready to pour</li>
           <li>On the Town: Mannheim Steamroller at Thalia Mara Hall</li>
           <li>On the Wrist: a watch designed by its own fans</li>
@@ -441,11 +446,11 @@
         <ul>
           <li>On the Lot: new BMW offers through January 4</li>
           <li>On the Lot: BMW Certified. Drive the Smart Choice.</li>
-          <li>On the Workbench: tires, service and holiday hours</li>
+          <li>On the Workbench: book service before the holiday roads</li>
           <li>On Heritage: a hundred years of the Ring</li>
           <li>On the Road: the iX3 goes the distance</li>
           <li>On Saturday: hoops, a bowl to come, and one game in Jackson</li>
-          <li>On the Table: the soda fountain on Duling Avenue</li>
+          <li>On the Table: the soda fountain at Brent's Drugs</li>
           <li>In the Cup: Hoodoo Espresso, ready to pour</li>
           <li>On the Town: Mannheim Steamroller at Thalia Mara Hall</li>
           <li>On the Wrist: a watch designed by its own fans</li>
@@ -455,7 +460,7 @@
     <nav class="toc" aria-label="In this issue">
       <a href="#lot">On the Lot</a>
       <a href="#certified">BMW Certified</a>
-      <a href="#workbench">On the Workbench</a>
+      <a href="#workbench">Book Service Before the Holiday Roads</a>
       <a href="#heritage">On Heritage</a>
       <a href="#road">On the Road</a>
       <a href="#saturday">On Saturday</a>
@@ -530,9 +535,22 @@
 <section class="sec" id="certified">
 <p class="kicker">On the Lot</p>
 <h2>BMW Certified. Drive the Smart Choice.</h2>
-<p>At BMW of Jackson in Jackson, Mississippi, every BMW Certified vehicle is 5 years old or newer, with less than 60,000 miles and Genuine BMW Parts. Each one is backed by the BMW Certified Pre-Owned Limited Protection Plan: coverage for one year with unlimited miles, after the expiration of the 4 year/50,000-mile BMW New Vehicle/SAV Limited Warranty. As a BMW Certified owner, you'll also receive an additional three years of BMW Roadside Assistance.</p>
+<p>At BMW of Jackson in Jackson, Mississippi, every BMW Certified vehicle is 5 years old or newer, with less than 60,000 miles and Genuine BMW Parts. Each one is backed by the BMW Certified Pre-Owned Limited Protection Plan: coverage for one year with unlimited miles, after the expiration of the 4 year/50,000-mile BMW New Vehicle/SAV Limited Warranty. As a BMW Certified owner, you'll receive an additional three years of BMW Roadside Assistance and a complimentary oil change.</p>
+<div class="offers cpo-rates">
+<div class="offer"><p class="lbl">BMW Certified</p>
+<p class="amt">2.49% APR</p>
+<p class="note">Up to 72 months on all 2022-2024 BMW Certified iX Models</p></div>
+<div class="offer"><p class="lbl">BMW Certified</p>
+<p class="amt">2.99% APR</p>
+<p class="note">Up to 72 months on all 2022-2024 i4, i5, i7 BMW Certified Models</p></div>
+<div class="offer"><p class="lbl">BMW Certified</p>
+<p class="amt">4.99% APR</p>
+<p class="note">Up to 36 months on all 2021-2024 BMW Certified Models (Excluding 2022-2024 EVs)</p></div>
+</div>
+<ul class="cpo-chips"><li>$1,000 College Grad Offer</li><li>$500 BMW Certified Military and First Responder Credit</li><li>$500 BMW Certified Loyalty Credit</li><li>No Payments for up to 3 Months</li></ul>
+<p class="cpo-thru">All offers through January 4, 2027.</p>
 <p><a class="cta" href="https://bmwofjackson.net/inventory?cpo=true&amp;utm_source=ultimate-driver&utm_medium=site&utm_campaign=ultimate-driver-issue-04&utm_content=shop-certified">Shop BMW Certified</a>&nbsp;&nbsp;<a class="cta" href="https://bmwofjackson.net/new-bmw-specials?utm_source=ultimate-driver&amp;utm_medium=site&amp;utm_campaign=ultimate-driver-issue-04&amp;utm_content=shop-specials">Shop specials</a></p>
-<p class="fine">Some exclusions apply. With approved credit, see dealer for details.</p>
+<p class="fine">Some exclusions apply. With approved credit, see dealer for details. <a href="https://www.bmwofjackson.net/bmwcertified?utm_source=ultimate-driver&amp;utm_medium=site&amp;utm_campaign=ultimate-driver-issue-04&amp;utm_content=cpo-offers">See all BMW Certified offers</a></p>
 <p class="credit">BMW of Jackson · 1685 High Street, Jackson · (601) 354-2269. <a href="https://bmwofjackson.net/new-bmw-specials?utm_source=ultimate-driver&amp;utm_medium=site&amp;utm_campaign=ultimate-driver-issue-04&amp;utm_content=lot-footer-specials">See all new BMW specials</a> · <a href="https://bmwofjackson.net/inventory?cpo=true&amp;utm_source=ultimate-driver&utm_medium=site&utm_campaign=ultimate-driver-issue-04&utm_content=lot-footer-certified">Shop BMW Certified</a></p>
 </section>
 
@@ -558,7 +576,7 @@
 <p class="amt">From $119.99</p>
 <p class="note">Pricing varies by model and engine type. Expires 1/4/2027.</p></div>
       </div>
-      <p class="fine">Some exclusions apply. With approved credit, see dealer for details.</p>
+      <p class="fine">Some exclusions apply. With approved credit, see dealer for details. <a href="https://bmwofjackson.net/service-offers?utm_source=ultimate-driver&amp;utm_medium=site&amp;utm_campaign=ultimate-driver-issue-04&amp;utm_content=service-offers-fine">See service offers</a></p>
       <p><strong>Holiday hours:</strong> Christmas Eve, December 24: Holiday hours to be announced. Christmas Day, December 25: Closed. New Year's Eve, December 31: Holiday hours to be announced. New Year's Day, January 1: Closed.</p>
       <p>Planning a visit around the holidays? Call ahead first: <a href="tel:+16013542269">(601) 354-2269</a>.</p>
       <p>BMW of Jackson · 1685 High Street, Jackson · (601) 354-2269.</p>
@@ -684,11 +702,11 @@
     <section class="sec" id="table">
       <div class="cover-shot">
         <img src="../assets/bmwj-news-issue-04/bmwj-table-brents-i04.jpg" alt="A burger and onion rings at Brent's Drugs" style="object-position: 50% 40%;" />
-        <div class="lockup"><p class="kicker">On the Table</p><h2>The Soda Fountain on Duling Avenue</h2></div>
+        <div class="lockup"><p class="kicker">On the Table</p><h2>The Soda Fountain at Brent's Drugs</h2></div>
       </div>
       <p class="cap">Brent's Drugs · 655 Duling Avenue · Fondren</p>
       <p class="kicker">On the Table</p>
-      <h2>The Soda Fountain on Duling Avenue</h2>
+      <h2>The Soda Fountain at Brent's Drugs</h2>
       <p>Brent's Drugs opened in October 1946, when pharmacist Alvin Brent left downtown to open a pharmacy and soda fountain in Fondren. The pharmacy is long gone. The soda fountain is not: the counter and the classic bar stools are still in the original 1946 spot.</p>
       <p>Start with the <strong>Brent's Burger and onion rings</strong>. The menu runs to shakes, floats and sundaes. On Saturday, December 5, from 9 to 11 a.m., Santa stops by with free hot cocoa and marshmallows, and Brent's <strong>Peppermint Mini Shake</strong> is on hand.</p>
       <p>Brent's is closed on Christmas Day and New Year's Day. The rest of its hours are on its website.</p>
